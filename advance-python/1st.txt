@@ -1,0 +1,4 @@
+name : sankha 
+age : 20
+
+home : dubi

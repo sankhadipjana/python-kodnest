@@ -12,7 +12,7 @@ def high_priority_task():
             high_priority.set()
             time.sleep(0.5)
 
-
+            
 def low_priority_task():
     high_priority.wait()
     for i in range(3):
